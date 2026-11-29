@@ -1,4 +1,9 @@
-# Um canal por linha (só o nome, sem @). Apenas canais PÚBLICOS.
+# Um item por linha. Linhas começadas com # são ignoradas.
+#
+# CANAL: só o nome, sem @
+# GRUPO: escreva  grupo: parte do nome do grupo  (a conta do Telegram precisa estar no grupo)
+#         de grupos entram SOMENTE mensagens com link de artigo (sem conversa)
+
 ICUreview
-# canal2
-# canal3
+# grupo: Nome do meu grupo de artigos
+# outrocanal
