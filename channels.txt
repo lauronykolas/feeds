@@ -1,0 +1,4 @@
+# Um canal por linha (só o nome, sem @). Apenas canais PÚBLICOS.
+ICUreview
+# canal2
+# canal3
