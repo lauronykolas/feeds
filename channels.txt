@@ -5,5 +5,8 @@
 #         de grupos entram SOMENTE mensagens com link de artigo (sem conversa)
 
 ICUreview
+DeCaUMX
+loacro01
+Critical_Care1
 # grupo: Nome do meu grupo de artigos
 # outrocanal
